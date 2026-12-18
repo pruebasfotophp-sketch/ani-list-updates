@@ -1,9 +1,9 @@
 {
-  "type": "ota",
-  "version": "2.5.35",
-  "url": "https://pruebasfotophp-sketch.github.io/ani-list-updates/ota/bundles/ani-list-web-2.5.35.zip",
-  "minNativeVersion": 5,
-  "nativeVersion": 5,
+  "type": "apk",
+  "version": "2.6.0",
+  "url": "https://pruebasfotophp-sketch.github.io/ani-list-updates/ota/bundles/ani-list-2.6.0.apk",
+  "minNativeVersion": 6,
+  "nativeVersion": 6,
   "mandatory": false,
   "notes": "Nueva version disponible."
 }
